@@ -84,7 +84,7 @@
 				}
 			},
 			{
-				"name": "Execute Pipeline1",
+				"name": "eMail Alerting",
 				"type": "ExecutePipeline",
 				"dependsOn": [
 					{
