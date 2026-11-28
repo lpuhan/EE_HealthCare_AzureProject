@@ -9,6 +9,6 @@
 	},
 	"email_recipient": {
 		"type": "string",
-		"value": "lalatenduazure@gmail.com;lalatenduazure@gmail.com;lkd.nit@gmail.com"
+		"value": "lalatenduazure@gmail.com"
 	}
 }
